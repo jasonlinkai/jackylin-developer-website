@@ -1,25 +1,4 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "package.json",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/privacy-policy.html",
-      "dest": "/privacy-policy.html"
-    },
-    {
-      "src": "/privacy-policy-en.html",
-      "dest": "/privacy-policy-en.html"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",
