@@ -1,0 +1,17 @@
+{
+  "name": "word-king-privacy-policy",
+  "version": "1.0.0",
+  "description": "Privacy Policy website for Word King (英文單字王)",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "privacy-policy",
+    "word-king"
+  ],
+  "author": "Word King Team",
+  "license": "UNLICENSED"
+}
+
