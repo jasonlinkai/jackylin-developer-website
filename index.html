@@ -1,146 +1,113 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="英文單字王 (Word King) 隱私權政策">
-    <title>隱私權政策 - 英文單字王</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.6;
-            color: #1F2937;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 600px;
-            width: 100%;
-            background-color: #FFFFFF;
-            padding: 60px 40px;
-            border-radius: 16px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            text-align: center;
-        }
-        
-        .logo {
-            font-size: 48px;
-            margin-bottom: 20px;
-        }
-        
-        h1 {
-            color: #7C3AED;
-            font-size: 32px;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-        
-        .subtitle {
-            color: #6B7280;
-            font-size: 16px;
-            margin-bottom: 40px;
-        }
-        
-        .language-buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-            margin-top: 40px;
-        }
-        
-        .language-button {
-            display: block;
-            padding: 16px 32px;
-            background-color: #7C3AED;
-            color: #FFFFFF;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 18px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            border: 2px solid #7C3AED;
-        }
-        
-        .language-button:hover {
-            background-color: #6D28D9;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(124, 58, 237, 0.4);
-        }
-        
-        .language-button.secondary {
-            background-color: #FFFFFF;
-            color: #7C3AED;
-        }
-        
-        .language-button.secondary:hover {
-            background-color: #F3F4F6;
-        }
-        
-        .auto-redirect {
-            color: #9CA3AF;
-            font-size: 14px;
-            margin-top: 30px;
-        }
-        
-        @media (max-width: 768px) {
-            .container {
-                padding: 40px 20px;
-            }
-            
-            h1 {
-                font-size: 24px;
-            }
-            
-            .logo {
-                font-size: 36px;
-            }
-        }
-    </style>
-    <script>
-        // 自動偵測語言並重定向
-        (function() {
-            const lang = navigator.language || navigator.userLanguage;
-            const isChinese = lang.startsWith('zh');
-            
-            // 如果用戶在 3 秒內沒有點擊，自動重定向
-            setTimeout(function() {
-                if (isChinese) {
-                    window.location.href = 'privacy-policy.html';
-                } else {
-                    window.location.href = 'privacy-policy-en.html';
-                }
-            }, 3000);
-        })();
-    </script>
+    <meta name="description" content="JackyLin - Developer Portfolio & Apps">
+    <title>JackyLin - Developer</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="logo">📚</div>
-        <h1>英文單字王</h1>
-        <p class="subtitle">Word King Privacy Policy</p>
-        
-        <div class="language-buttons">
-            <a href="privacy-policy.html" class="language-button">
-                繁體中文
-            </a>
-            <a href="privacy-policy-en.html" class="language-button secondary">
-                English
-            </a>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">👨‍💻</span>
+                <span class="logo-text">JackyLin</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="https://github.com/jasonlinkai" class="nav-link" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/jacky-lin-5175791a1" class="nav-link" target="_blank">LinkedIn</a>
+            </div>
         </div>
-        
-        <p class="auto-redirect">將在 3 秒後自動跳轉到您的語言版本...</p>
-    </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="profile-hero">
+            <div class="container">
+                <div class="profile-content">
+                    <div class="profile-avatar">👨‍💻</div>
+                    <h1 class="profile-name">JackyLin</h1>
+                    <p class="profile-title">Front-end Engineer</p>
+                    <p class="profile-location">📍 Taipei, Taiwan</p>
+                    <div class="profile-links">
+                        <a href="https://github.com/jasonlinkai" target="_blank" class="profile-link">
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jacky-lin-5175791a1" target="_blank" class="profile-link">
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:loveguitar668@gmail.com" class="profile-link">
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="apps-section">
+            <div class="container">
+                <h2 class="section-title">My Apps</h2>
+                <div class="apps-grid">
+                    <div class="app-card">
+                        <div class="app-icon">📚</div>
+                        <div class="app-content">
+                            <h3 class="app-name">Word King</h3>
+                            <p class="app-description">Professional English Vocabulary Learning App</p>
+                            <div class="app-tags">
+                                <span class="app-tag">Education</span>
+                                <span class="app-tag">iOS</span>
+                                <span class="app-tag">Android</span>
+                            </div>
+                            <div class="app-links">
+                                <a href="word-king/index.html" class="app-link">View Details</a>
+                                <a href="word-king/privacy-policy.html" class="app-link secondary">Privacy Policy</a>
+                                <a href="word-king/terms-of-service.html" class="app-link secondary">Terms</a>
+                                <a href="word-king/support.html" class="app-link secondary">Support</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder for future apps -->
+                    <!-- 
+                    <div class="app-card">
+                        <div class="app-icon">🚀</div>
+                        <div class="app-content">
+                            <h3 class="app-name">Future App</h3>
+                            <p class="app-description">App description here</p>
+                            <div class="app-tags">
+                                <span class="app-tag">Category</span>
+                            </div>
+                            <div class="app-links">
+                                <a href="future-app/index.html" class="app-link">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <h2 class="section-title">About</h2>
+                <div class="about-content">
+                    <p>Front-end engineer passionate about building user-friendly applications and creating great user experiences.</p>
+                    <p>Currently focusing on mobile app development and web technologies.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; JackyLin. All rights reserved.</p>
+            <p class="footer-links">
+                <a href="https://github.com/jasonlinkai" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/jacky-lin-5175791a1" target="_blank">LinkedIn</a> |
+                <a href="mailto:loveguitar668@gmail.com">Contact</a>
+            </p>
+        </div>
+    </footer>
 </body>
 </html>
-

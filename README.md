@@ -1,86 +1,160 @@
-# Word King Privacy Policy Website
+# JackyLin Developer Website
 
-英文單字王 (Word King) 隱私權政策網站
+Multi-App Developer Portfolio Website
 
-## 專案說明
+## Project Description
 
-這是 Word King 應用程式的隱私權政策網站，提供繁體中文和英文兩種語言版本。
+This is a multi-app developer website showcasing all applications developed by JackyLin. The website follows a portfolio-style architecture similar to GitHub profiles, where each app has its own dedicated section with privacy policy, terms of service, and support pages.
 
-## 檔案結構
+## Website Structure
+
+### Main Pages
+
+- **Home** (`index.html`)
+  - Developer profile and information
+  - List of all applications
+  - Links to GitHub and LinkedIn
+
+- **App Pages** (e.g., `word-king/index.html`)
+  - Individual app details
+  - App features and information
+  - Links to legal documents
+
+### App-Specific Pages
+
+Each app has its own directory with:
+- `index.html` - App homepage
+- `privacy-policy.html` - Privacy policy
+- `terms-of-service.html` - Terms of service
+- `support.html` - Support and FAQ
+
+## File Structure
 
 ```
 .
-├── index.html              # 主頁（語言選擇頁面）
-├── privacy-policy.html     # 繁體中文隱私權政策
-├── privacy-policy-en.html  # 英文隱私權政策
-├── vercel.json             # Vercel 部署配置
-├── package.json            # 專案配置
-└── README.md               # 本檔案
+├── index.html                  # Main homepage (portfolio)
+├── styles.css                  # Shared stylesheet
+├── app-ads.txt                 # Google AdMob verification (for Word King)
+├── .well-known/
+│   └── app-ads.txt            # Standard location ad verification
+├── word-king/                  # Word King app
+│   ├── index.html
+│   ├── privacy-policy.html
+│   ├── terms-of-service.html
+│   └── support.html
+├── vercel.json                 # Vercel deployment configuration
+├── package.json                # Project configuration
+└── README.md                   # This file
 ```
 
-## 部署到 Vercel
+## Current Apps
 
-### 方法一：使用 Vercel CLI
+### Word King
+- **Description**: Professional English Vocabulary Learning App
+- **Category**: Education
+- **Platform**: iOS, Android
+- **Version**: 1.6.2
+- **Bundle ID**: com.app.wordking
 
-1. 安裝 Vercel CLI：
+## Adding New Apps
+
+To add a new app:
+
+1. Create a new directory for the app (e.g., `new-app/`)
+2. Create the following files in that directory:
+   - `index.html` - App homepage
+   - `privacy-policy.html` - Privacy policy
+   - `terms-of-service.html` - Terms of service
+   - `support.html` - Support page
+3. Update `index.html` to add the new app card in the apps grid
+4. Use `../styles.css` for CSS in app subdirectories
+5. Update navigation to link back to main homepage
+
+## App Store Compliance
+
+### iOS App Store Requirements
+
+✅ **Privacy Policy** - Complete privacy policy page for each app  
+✅ **Developer Website** - Application information and contact details  
+✅ **Support Page** - User support and FAQ  
+✅ **Terms of Service** - Clear terms and conditions  
+
+### Google Play Store Requirements
+
+✅ **Privacy Policy** - Compliant with Google Play policies  
+✅ **Developer Information** - Developer contact information  
+✅ **app-ads.txt** - Google AdMob advertising verification file (if applicable)  
+✅ **Support Page** - User support and issue reporting channel  
+
+## Deploy to Vercel
+
+### Method 1: Using Vercel CLI
+
+1. Install Vercel CLI:
    ```bash
    npm i -g vercel
    ```
 
-2. 在專案目錄中執行：
+2. Run in project directory:
    ```bash
    vercel
    ```
 
-3. 按照提示完成部署
+3. Follow the prompts to complete deployment
 
-### 方法二：使用 GitHub 整合
+### Method 2: Using GitHub Integration
 
-1. 將此專案推送到 GitHub
+1. Push this project to GitHub
 
-2. 在 [Vercel Dashboard](https://vercel.com/dashboard) 中：
-   - 點擊 "New Project"
-   - 選擇你的 GitHub repository
-   - Vercel 會自動偵測設定並部署
+2. In [Vercel Dashboard](https://vercel.com/dashboard):
+   - Click "New Project"
+   - Select your GitHub repository
+   - Vercel will automatically detect settings and deploy
 
-### 方法三：使用 Vercel Dashboard
+### Method 3: Using Vercel Dashboard
 
-1. 登入 [Vercel Dashboard](https://vercel.com/dashboard)
-2. 點擊 "New Project"
-3. 上傳專案資料夾或連接 Git repository
-4. Vercel 會自動部署
+1. Login to [Vercel Dashboard](https://vercel.com/dashboard)
+2. Click "New Project"
+3. Upload project folder or connect Git repository
+4. Vercel will automatically deploy
 
-## 本地開發
+## Local Development
 
-如果需要本地預覽：
+If you need to preview locally:
 
 ```bash
-# 使用 serve
+# Using serve
 npx serve .
 
-# 或使用 Python
+# Or using Python
 python3 -m http.server 8000
 
-# 或使用 Node.js http-server
+# Or using Node.js http-server
 npx http-server
 ```
 
-然後在瀏覽器中開啟 `http://localhost:8000`
+Then open `http://localhost:8000` in your browser
 
-## 功能特色
+## Features
 
-- ✅ 響應式設計，支援手機和桌面裝置
-- ✅ 雙語支援（繁體中文、英文）
-- ✅ 自動語言偵測和重定向
-- ✅ 現代化 UI 設計
-- ✅ SEO 優化
-- ✅ 安全性標頭設定
+- ✅ Multi-app portfolio architecture
+- ✅ Responsive design, supports mobile and desktop devices
+- ✅ English only
+- ✅ Unified navigation system
+- ✅ Modern UI design
+- ✅ SEO optimized
+- ✅ Security headers configured
+- ✅ App store compliant
 
-## 聯絡資訊
+## Developer Information
 
-如有任何問題，請聯絡：loveguitar668@gmail.com
+- **Name**: JackyLin
+- **Title**: Front-end Engineer
+- **Location**: Taipei, Taiwan
+- **GitHub**: [@jasonlinkai](https://github.com/jasonlinkai)
+- **LinkedIn**: [jacky-lin-5175791a1](https://www.linkedin.com/in/jacky-lin-5175791a1)
+- **Email**: loveguitar668@gmail.com
 
-## 授權
+## License
 
-© 2025 Word King. All rights reserved.
-
+© 2025 JackyLin. All rights reserved.
